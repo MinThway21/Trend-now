@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trend Now</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="home">
+    <header class="site-header">
+        <a class="logo" href="index.html">Trend <span>Now.</span></a>
+        <nav class="main-nav">
+            <a class="active" href="index.html">ホーム</a>
+            <a href="smartphone.html">スマホ</a>
+            <a href="fashion.html">ファッション</a>
+            <a href="shoes.html">シューズ</a>
+        </nav>
+        <div class="header-actions">
+            <form class="header-search" action="search.html">
+                <input type="search" name="q" placeholder="商品・ブランドを検索">
+                <button type="submit">⌕</button>
+            </form>
+            <a class="icon-link" href="favorites.html">
+
+                ♡ <span id="favoriteCount">0</span>
+            </a>
+            <a class="icon-link" href="compare.html">
+
+                ⇄ <span id="compareCount">0</span>
+            </a>
+        </div>
+        <button class="menu-toggle" id="menuToggle">☰</button>
+    </header>
+    <main>
+        <!-- Hero -->
+        <section class="hero hero-home">
+            <div class="hero-copy">
+                <p class="eyebrow">DISCOVER YOUR NEXT FAVORITE</p>
+                <h1>
+
+                    今、気になる商品を<br>
+                    <span>見つけよう。</span>
+                </h1>
+                <p class="hero-description">
+
+                    スマホ・ファッション・シューズの
+
+                    注目アイテムを検索して、比較して、
+
+                    自分に合う商品を見つけよう。
+                </p>
+                <div class="hero-buttons">
+                    <a href="#categories" class="button button-dark">
+
+                        商品を探す →
+                    </a>
+                    <a href="compare.html" class="button button-light">
+
+                        商品を比較する
+                    </a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-orbit orbit-one"></div>
+                <div class="hero-orbit orbit-two"></div>
+                <div class="hero-sticker">TREND<br>2026</div>
+                <div class="hero-emoji">✦</div>
+                <div class="hero-note">FIND<br>YOUR<br>STYLE.</div>
+            </div>
+        </section>
+        <!-- Categories -->
+        <section class="section-block" id="categories">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE</p>
+                    <h2>カテゴリーから探す</h2>
+                </div>
+                <p>気になるジャンルを選んでください。</p>
+            </div>
+            <div class="category-grid">
+                <a href="smartphone.html" class="category-tile tile-phone">
+                    <span class="tile-number">01</span>
+                    <span class="tile-icon">📱</span>
+                    <span class="tile-title">スマホ</span>
+                    <span class="tile-subtitle">SMARTPHONE</span>
+                    <span class="tile-arrow">↗</span>
+                </a>
+                <a href="fashion.html" class="category-tile tile-fashion">
+                    <span class="tile-number">02</span>
+                    <span class="tile-icon">👕</span>
+                    <span class="tile-title">ファッション</span>
+                    <span class="tile-subtitle">FASHION</span>
+                    <span class="tile-arrow">↗</span>
+                </a>
+                <a href="shoes.html" class="category-tile tile-shoes">
+                    <span class="tile-number">03</span>
+                    <span class="tile-icon">👟</span>
+                    <span class="tile-title">シューズ</span>
+                    <span class="tile-subtitle">SHOES</span>
+                    <span class="tile-arrow">↗</span>
+                </a>
+            </div>
+        </section>
+        <!-- Featured Products -->
+        <section class="section-block">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EDITOR'S PICKS</p>
+                    <h2>注目の商品</h2>
+                </div>
+                <a href="search.html" class="text-link">
+
+                    すべて見る →
+                </a>
+            </div>
+            <div class="product-grid" id="featuredProducts"></div>
+        </section>
+        <!-- Comparison Banner -->
+        <section class="feature-banner">
+            <div>
+                <p class="eyebrow">SMART CHOICE</p>
+                <h2>気になる商品を<br>比べてみよう。</h2>
+                <p>スペックや特徴を並べて、自分に合う商品をチェック。</p>
+            </div>
+            <a href="compare.html" class="button button-white">
+
+                比較ページへ →
+            </a>
+        </section>
+        <!-- About -->
+        <section class="section-block info-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">ABOUT</p>
+                    <h2>Trend Now について</h2>
+                </div>
+            </div>
+            <div class="info-grid">
+                <article>
+                    <span>01</span>
+                    <h3>見つける</h3>
+                    <p>カテゴリーやキーワードから商品を探せます。</p>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3>比べる</h3>
+                    <p>商品を最大3つまで比較できます。</p>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3>保存する</h3>
+                    <p>お気に入りに登録して、あとから確認できます。</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <a class="logo footer-logo" href="index.html">
+
+            Trend <span>Now.</span>
+        </a>
+        <p>商品選びを、もっと簡単に。</p>
+        <small>© 2026 Trend Now.</small>
+    </footer>
+</body>
+
+</html>

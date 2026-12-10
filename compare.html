@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Trend Nowで商品を比較できます。">
+    <title>商品比較 | Trend Now</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="compare">
+    <header class="site-header">
+        <a class="logo" href="index.html">
+
+            Trend <span>Now.</span>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html">ホーム</a>
+            <a href="smartphone.html">スマホ</a>
+            <a href="fashion.html">ファッション</a>
+            <a href="shoes.html">シューズ</a>
+        </nav>
+        <div class="header-actions">
+            <form class="header-search" action="search.html">
+                <input type="search" name="q" placeholder="商品・ブランドを検索">
+                <button type="submit">⌕</button>
+            </form>
+            <a class="icon-link" href="favorites.html">
+
+                ♡ <span id="favoriteCount">0</span>
+            </a>
+            <a class="icon-link" href="compare.html">
+
+                ⇄ <span id="compareCount">0</span>
+            </a>
+        </div>
+        <button class="menu-toggle" id="menuToggle">
+
+            ☰
+        </button>
+    </header>
+
+    <main>
+        <!-- Compare Hero -->
+        <section class="page-hero">
+            <p class="eyebrow">SMART CHOICE</p>
+            <h1>⇄ 商品を比較する</h1>
+            <p>
+
+                気になる商品を並べて、特徴を比べてみよう。
+            </p>
+        </section>
+
+        <!-- Comparison Section -->
+        <section class="section-block listing-section">
+            <div class="listing-toolbar">
+                <div>
+                    <p class="eyebrow">PRODUCT COMPARISON</p>
+                    <h2>商品比較一覧</h2>
+                    <p>
+
+                        商品は最大3つまで比較できます。
+                    </p>
+                </div>
+                <button class="button button-light" id="clearCompare" type="button">
+
+                    比較リストを削除
+                </button>
+            </div>
+
+            <!-- Comparison Table -->
+            <div id="comparisonArea" class="comparison-area"></div>
+
+            <!-- Empty Message -->
+            <p class="empty-state hidden" id="emptyState">
+
+                比較する商品がまだありません。
+
+                商品一覧から「比較する」を選択してください。
+            </p>
+        </section>
+
+        <!-- How to use -->
+        <section class="ranking-note">
+            <h2>💡 比較機能の使い方</h2>
+            <p>
+
+                ① 商品一覧から比較したい商品を選びます。
+                <br>
+
+                ② 「比較する」ボタンを押します。
+                <br>
+
+                ③ このページで商品の特徴を確認できます。
+            </p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <a class="logo footer-logo" href="index.html">
+
+            Trend <span>Now.</span>
+        </a>
+        <p>商品選びを、もっと簡単に。</p>
+        <small>
+
+            © 2026 Trend Now.
+        </small>
+    </footer>
+</body>
+
+</html>
